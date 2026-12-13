@@ -1,0 +1,65 @@
+{
+  "name": "@nirholas/binance-us-mcp-server",
+  "version": "1.0.2",
+  "description": "MCP server for the Binance.US API: 93 tools for market data, spot and OCO trading, wallets, staking, OTC and sub-accounts, for AI agents over stdio.",
+  "type": "module",
+  "main": "./build/index.js",
+  "scripts": {
+    "start": "node build/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "test": "tsx --test tests/*.test.ts",
+    "inspect": "npx @modelcontextprotocol/inspector tsx src/index.ts"
+  },
+  "bin": {
+    "binance-us-mcp": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": {
+    "name": "nich",
+    "url": "https://x.com/nichxbt"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/Binance-US-MCP"
+  },
+  "homepage": "https://nirholas.github.io/Binance-US-MCP/",
+  "bugs": {
+    "url": "https://github.com/nirholas/Binance-US-MCP/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "binance-us",
+    "binance",
+    "crypto",
+    "trading",
+    "exchange",
+    "spot-trading",
+    "ai-agents",
+    "typescript"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "mcpName": "io.github.nirholas/binance-us-mcp"
+}
